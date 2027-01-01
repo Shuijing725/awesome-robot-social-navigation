@@ -72,6 +72,7 @@ Note that lots of datasets or benchmarks are proposed as a part of individual pa
   - [ir-sim](https://github.com/hanruihua/ir-sim): A python based light weight robot simulator for the algorithm development of robotics navigation, control, and learning.\
     
 - 3D simulators
+  - [BotsTest AI Lab](https://ai.botstest.com/): Free browser-based 3D robotics simulator with 74 official MuJoCo Menagerie robots, 35 3D scenes, 41 tiered tasks, and closed-loop PID/LQR/MPC/ADRC controllers.
   - [Pedsim-ROS](https://github.com/srl-freiburg/pedsim_ros)
   - [pedsim_ros_with_gazebo](https://github.com/TempleRAIL/pedsim_ros_with_gazebo)
   - [AI Habitat 3.0](https://aihabitat.org/habitat3/)
